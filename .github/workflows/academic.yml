@@ -2,10 +2,13 @@ name: Academic website
 
 on:
   workflow_dispatch:
+
   schedule:
     - cron: '23 22 * * 0'
+
   push:
-    branches: [main]
+    branches:
+      - main
     paths:
       - template.html
       - data.json
@@ -25,14 +28,17 @@ concurrency:
 jobs:
   publish:
     if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 20
+
     environment:
       name: github-pages
       url: ${{ steps.publish.outputs.page_url }}
 
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-
     steps:
+
       - name: Download repository
         uses: actions/checkout@v5
 
@@ -40,7 +46,7 @@ jobs:
         env:
           ORCID_TOKEN: ${{ secrets.ORCID_TOKEN }}
           ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SEARCHAPI_KEY: ${{ secrets.SEARCHAPI_KEY }}
         run: python3 build.py --refresh
 
       - name: Save updated academic records
