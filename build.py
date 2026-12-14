@@ -78,6 +78,27 @@ def annual(issn,headers):
     if not result:raise ValueError()
     return source,result
 
+def searchapi_stats():
+    params=urlencode(dict(engine='google_scholar_author',author_id=scholar,hl='en'))
+    result=fetch('https://www.searchapi.io/api/v1/search?'+params,
+                 {'Authorization':'Bearer '+os.environ['SEARCHAPI_KEY'].strip()})
+    if result.get('search_parameters',{}).get('author_id',scholar)!=scholar:
+        raise ValueError('Unexpected author')
+    table=result['cited_by']['table']
+    col=[str(h).strip().lower() for h in table['headers']].index('all')
+    values={}
+    for row in table['rows']:
+        key=re.sub('[^a-z0-9]','',str(row[0]).lower())
+        if key in ('citations','hindex','i10index'):
+            raw=re.sub(r'[,\s]','',str(row[col]))
+            if not raw.isdecimal():
+                raise ValueError('Invalid metric')
+            values[key]=int(raw)
+    if not values['citations'] or values['hindex']**2>values['citations'] or 10*values['i10index']>values['citations']:
+        raise ValueError('Inconsistent author metrics')
+    print('Google Scholar totals updated via SearchApi')
+    return dict(date=today+' · SearchApi',citations=values['citations'],h=values['hindex'],i10=values['i10index'])
+
 def stats():
     r=fetch('https://serpapi.com/search.json?'+urlencode(dict(engine='google_scholar_author',author_id=scholar,hl='en',api_key=os.environ['SERPAPI_KEY'])))
     table={k:int(v['all']) for row in r['cited_by']['table'] for k,v in row.items()}
@@ -96,7 +117,9 @@ def refresh(d):
     headers={'X-ELS-APIKey':os.getenv('ELSEVIER_API_KEY','')}
     if headers['X-ELS-APIKey']:
         keys.update(attempt('Scopus',lambda:scopus_dois(headers)) or set())
-    if os.getenv('SERPAPI_KEY'):
+    if os.getenv('SEARCHAPI_KEY'):
+        d['scholar']=attempt('Google Scholar',searchapi_stats) or d['scholar']
+    elif os.getenv('SERPAPI_KEY'):
         d['scholar']=attempt('Google Scholar',stats) or d['scholar']
     count=0
     for key in sorted(keys-set(d.get('exclude',[]))):
