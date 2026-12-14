@@ -235,7 +235,7 @@ summary{cursor:pointer}.note{margin-top:12px}.hero svg{position:absolute;right:-
 }
 .entry h3 a:hover{text-decoration:underline}.avatar img[hidden]{display:none}
 @media(max-width:480px){.tab-nav{display:grid;grid-template-columns:repeat(4,1fr)}.tab-btn{font-size:11px;padding-inline:3px;white-space:normal}.tab-btn:nth-child(5){grid-column:span 2}}
-</style>
+.intro h2{font:bold 27px Georgia;color:#153558}.intro h3{font:bold 19px Georgia;color:#174a59;margin:22px 0 6px}.intro p{font-size:15px;line-height:1.72;margin-top:10px;color:#334961}.summaryPubs{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid #dde6ed;padding-top:18px;margin-top:22px}.summaryPubs h3{margin:0}.summaryPubs p{font-size:14px;margin-top:4px}</style>
 </head>
 <body>
 
@@ -272,13 +272,6 @@ summary{cursor:pointer}.note{margin-top:12px}.hero svg{position:absolute;right:-
 
   <!-- SIDEBAR -->
   <aside class="sidebar">
-
-    <div class="card">
-      <div class="card-head"><i class="fas fa-user-circle"></i><h3>Biography</h3></div>
-      <div class="card-body">
-<p class="bio-text">I study how isolated microgrids can keep frequency and voltage stable as renewable generation and electricity demand change. My research combines fractional-order control, optimization and energy storage.</p>
-      </div>
-    </div>
 
     <div class="card">
       <div class="card-head"><i class="fas fa-tags"></i><h3>Research Keywords</h3></div>
@@ -361,8 +354,16 @@ summary{cursor:pointer}.note{margin-top:12px}.hero svg{position:absolute;right:-
       <!-- ── OVERVIEW TAB ── -->
       <div class="tab-pane active" id="tab-overview">
 
-<div class="row"><h2>Recent publications</h2><button class="allpapers" onclick="switchTab('publications')">View all papers →</button></div>
-<div id="recent"></div></div>
+<div class="intro">
+<h2>About me</h2>
+<p>I’m Abdelmonem Elsawy Khalil, an electrical power engineer and educator. I work as a Postdoctoral Fellow at Harbin Institute of Technology, Shenzhen, and an Assistant Professor of Electrical Power Engineering at Cairo University, where I earned my Ph.D. in 2024.</p>
+<h3>Research</h3>
+<p>How can a microgrid keep its frequency and voltage stable when a cloud passes over a solar array or demand suddenly rises? I study this question in low-inertia microgrids that operate independently of the main grid. I design and test controllers that coordinate generators and battery storage to respond to these changes.</p>
+<p>My research also covers renewable energy forecasting and the placement and sizing of distributed energy resources in power networks.</p>
+<h3>Teaching and supervision</h3>
+<p>I’ve taught electrical engineering since 2012. At Cairo University, I supervise graduate research on topics including battery storage, demand response and energy management in isolated microgrids.</p>
+<div class="summaryPubs"><div><h3>Publications</h3><p id="archiveSummary"></p></div><button class="allpapers" onclick="switchTab('publications')">View all papers →</button></div>
+</div></div>
 <div class="tab-pane" id="tab-publications"><div class="row"><h2 id="sectionTitle">Publications</h2><span id="count" aria-live="polite"></span></div>
 <div class="controls"><button aria-pressed="true">All</button><button>Journal</button><button>Conference</button><button>Journal metrics</button><input type="search" aria-label="Search publications" placeholder="Search title, author, journal or DOI"><select aria-label="Publication year"><option value="">All years</option></select></div>
 <div id="results"></div></div>
@@ -642,7 +643,7 @@ function draw(){
  if(!seen.size)el(out,'p','No matches. Try a different search or year.')
 }
 document.querySelectorAll('.controls button').forEach(b=>b.onclick=()=>{mode=b.textContent;document.querySelectorAll('.controls button').forEach(t=>t.setAttribute('aria-pressed',t===b));draw()})
-q.oninput=year.onchange=draw;draw(); [...out.children].slice(0,3).forEach(p=>$('#recent').append(p.cloneNode(true)));
+q.oninput=year.onchange=draw;draw(); $('#archiveSummary').textContent=works.length+' papers in this archive · '+journals+' journal articles and '+(works.length-journals)+' conference papers';
 $('#status').textContent='Publication count reflects this archive. Crossref citations and Scholar totals cover different records. '+Object.entries(d.status).map(([k,v])=>k+' · '+v).join(' | ')
 renderTimeline(EMPLOYMENT,'emp-timeline');renderTimeline(EDUCATION,'edu-timeline');renderResearch();renderTeaching();renderReviews();renderSkills();externalLinks()
 </script></body></html>
