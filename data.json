@@ -1,0 +1,110 @@
+{
+  "works": {
+    "10.1016/j.est.2026.125705": {
+      "title": "Source-dedicated exponential controllers tuned by a stochastic paint optimizer for coordinated frequency and voltage regulation in low-inertia isolated microgrid",
+      "authors": "A. E. Khalil, X. Zhang, G. Wang, S. M. Elnady, J. M. Guerrero, K. H. Ali, and M. H. Alham",
+      "year": 2027,
+      "venue": "Journal of Energy Storage",
+      "kind": "Journal"
+    },
+    "10.1049/enc2.70051": {
+      "title": "Large language model-enhanced deep reinforcement learning for voltage control in active distribution networks",
+      "authors": "J. Ma, X. Zhang, G. Wang, Y. Ye, F. Wen, J. Qiu, and A. E. Khalil",
+      "year": 2026,
+      "venue": "Energy Conversion and Economics",
+      "kind": "Journal"
+    },
+    "10.1016/j.rser.2026.117148": {
+      "title": "Fractional-order techniques in renewable energy microgrids: A comprehensive survey of modeling, control, and forecasting methods",
+      "authors": "S. M. Elnady, J. M. Guerrero, K. Louassaa, A. Azeem, X. Zhang, M. H. Alham, G. Wang, and A. E. Khalil",
+      "year": 2026,
+      "venue": "Renewable and Sustainable Energy Reviews",
+      "kind": "Journal"
+    },
+    "10.1016/j.compeleceng.2025.110715": {
+      "title": "Optimal placement and sizing of distributed energy resources in active distribution networks under uncertainty: A multi-objective approach using electric eel foraging optimization",
+      "authors": "A. Elsawy Khalil, J. S. Sedky, A. M. Ibrahim, and T. A. Boghdady",
+      "year": 2025,
+      "venue": "Computers and Electrical Engineering",
+      "kind": "Journal"
+    },
+    "10.1016/j.est.2024.110606": {
+      "title": "A novel multi-objective tuning formula for load frequency controllers in an isolated low-inertia microgrid incorporating PV/wind/FC/BESS",
+      "authors": "A. Elsawy Khalil, T. A. Boghdady, M. H. Alham, and D. K. Ibrahim",
+      "year": 2024,
+      "venue": "Journal of Energy Storage",
+      "kind": "Journal"
+    },
+    "10.1016/j.asej.2023.102526": {
+      "title": "A novel cascade-loop controller for load frequency control of isolated microgrid via dandelion optimizer",
+      "authors": "A. Elsawy Khalil, T. A. Boghdady, M. H. Alham, and D. K. Ibrahim",
+      "year": 2024,
+      "venue": "Ain Shams Engineering Journal",
+      "kind": "Journal"
+    },
+    "10.1109/access.2023.3234043": {
+      "title": "Enhancing the conventional controllers for load frequency control of isolated microgrids using proposed multi-objective formulation via artificial rabbits optimization algorithm",
+      "authors": "A. E. Khalil, T. A. Boghdady, M. H. Alham, and D. K. Ibrahim",
+      "year": 2023,
+      "venue": "IEEE Access",
+      "kind": "Journal"
+    },
+    "10.1109/mepcon66918.2026.11360215": {
+      "title": "Techno-Economic Analysis of a Hybrid Diesel-Wind-Battery System for a Case Study in Egypt",
+      "authors": "A. E. Khalil, M. A. Mohamed, A. A. Hanafi, H. A. Taha, X. Zhang, G. Wang, and A. M. Zobaa",
+      "year": 2025,
+      "venue": "MEPCON",
+      "kind": "Conference"
+    },
+    "10.1049/icp.2025.3343": {
+      "title": "Advanced magnetic-integrated multi-trap LCL filter to suppress harmonics in avionics systems",
+      "authors": "M. Al-Barashi, Y. Wang, A. Zou, Z. Tang, J. Yang, R. N. Ali Algburi, A. M. Zobaa, A. E. Khalil, M. S. R. Saeed, and S. M. Sadek",
+      "year": 2025,
+      "venue": "IET Conference Proceedings",
+      "kind": "Conference"
+    },
+    "10.1109/mepcon63025.2024.10850278": {
+      "title": "Spatial and Capacity Optimization of Grid-Connected Photovoltaic Systems Using Crayfish Algorithm",
+      "authors": "A. E. Khalil, H. M. Elsayed, O. S. Nassar, A. E. Azb, M. H. Botros, and Y. K. Hussein",
+      "year": 2024,
+      "venue": "MEPCON",
+      "kind": "Conference"
+    },
+    "10.1109/mepcon63025.2024.10850475": {
+      "title": "Enhancing Microgrid Energy Management Incorporating Renewable Energy and Energy Storage Systems via Geometric Mean Optimizer",
+      "authors": "A. E. Khalil, A. M. Abdellatif, A. A. Abdelrazek, A. G. Abu-Almajd, S. Selim, and A. M. Zobaa",
+      "year": 2024,
+      "venue": "MEPCON",
+      "kind": "Conference"
+    },
+    "10.1109/mepcon63025.2024.10850440": {
+      "title": "Combined Voltage and Frequency Regulation for Isolated Microgrid via Flow Direction Algorithm",
+      "authors": "A. E. Khalil, K. H. Ali, and M. H. Alham",
+      "year": 2024,
+      "venue": "MEPCON",
+      "kind": "Conference"
+    },
+    "10.1109/mepcon63025.2024.10850456": {
+      "title": "Techno-Economic and Environmental Analysis of Hybrid Microgrids: A Real Case Study for An Industrial Application in Egypt",
+      "authors": "A. M. Zobaa, A. A. H. Saleh, R. H. F. Mikhael, A. M. G. Abdulsalam, and A. E. Khalil",
+      "year": 2024,
+      "venue": "MEPCON",
+      "kind": "Conference"
+    },
+    "10.1109/mepcon58725.2023.10462456": {
+      "title": "Novel Single Loop Load Frequency Controller for Isolated Microgrid Via Geometric Mean Optimization",
+      "authors": "A. E. Khalil, M. H. Alham, T. A. Boghdady, and D. K. Ibrahim",
+      "year": 2023,
+      "venue": "MEPCON",
+      "kind": "Conference"
+    }
+  },
+  "scholar": {
+    "citations": 295,
+    "h": 5,
+    "i10": 5,
+    "date": "Dec 2026 \u00b7 CV"
+  },
+  "journals": {},
+  "status": {}
+}
