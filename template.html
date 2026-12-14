@@ -1,32 +1,609 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dr. Abdelmonem Elsawy Khalil | Electrical Power Engineering</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Abdelmonem Elsawy Khalil — Academic Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#132e39;font:16px/1.55 Arial,sans-serif}main,nav,section,footer{width:min(1120px,91%);margin:auto}header{background:#092737;color:white}nav,.line,.controls,.links,.stats{display:flex;align-items:center;gap:22px;flex-wrap:wrap}nav{padding:20px 0;border-bottom:1px solid #ffffff24;font-size:14px}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}nav b{margin-right:auto;font: bold 21px Georgia}nav b span{color:#68e1c7}section{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;padding:49px 0 43px;gap:3%}small,.tag{font:bold 12px/1.5 monospace;text-transform:uppercase;letter-spacing:1.3px;color:#147265}header small{color:#7be1ce}h1,h2,h3,p{margin:0}h1{font:normal clamp(44px,5vw,70px)/1.03 Georgia;letter-spacing:-2px;margin:16px 0 22px}section p{color:#cee0e5;margin:5px 0;font-size:15px}section strong{color:white}.links{gap:8px;margin-top:24px}.links a{font-size:13px;padding:7px 11px;border-radius:5px;border:1px solid #ffffff45}.links a:first-child{background:#82e2cb;color:#082839;font-weight:bold}svg{width:100%}.stats{background:white;padding:24px 5%;justify-content:space-between;border:1px solid #dee5e3;border-radius:12px;margin:28px 0 44px}.stats b{display:block;font:36px Georgia}.stats div{font-size:14px;color:#425962}.stats b{color:#103442}.stats div:last-child{border-left:1px solid #ddd;padding-left:4%}h2{font:38px Georgia;letter-spacing:-1px}.line{justify-content:space-between;margin:12px 0 25px}.controls{gap:8px;margin-bottom:18px}button,input,select{color:inherit;font:14px Arial;background:white;padding:11px 15px;border:1px solid #cedbd9;border-radius:7px;max-width:100%}button,select{cursor:pointer}button[aria-pressed=true],button:hover{background:#0c5554;color:white}input{flex:1;min-width:145px}article,aside{border-top:1px solid #ccd9d6;display:grid;grid-template-columns:95px 1fr;gap:12px;padding:24px 0}article>div{min-width:0;overflow-wrap:anywhere}h3{font:normal 23px/1.25 Georgia;margin:6px 0 9px}article p,aside p,footer{color:#4d626c;font-size:14px}.year{font:24px Georgia}.meta{margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:#096958}.meta a{font-weight:bold;text-decoration:underline}aside{grid-template-columns:1fr 1fr;gap:7%;margin-top:40px;padding:40px 0}aside p{margin:12px 0}footer{border-top:1px solid #ccd9d6;padding:26px 0 50px}summary{cursor:pointer}table{border-collapse:collapse;font-size:14px;width:100%;margin:14px 0}td,th{border-bottom:1px solid #dae3e0;padding:8px 4px;text-align:left}td a{text-decoration:underline;color:#066253}
-@media(max-width:760px){section,aside{grid-template-columns:1fr;gap:20px}section{padding:30px 0}svg{max-width:410px;margin:auto}nav{gap:12px}nav b{width:100%}.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stats div:last-child{grid-column:1/-1;border:0;padding:0}article{grid-template-columns:1fr;gap:3px}.year{font-size:18px}h2{font-size:32px}h3{font-size:21px}.controls{gap:6px}.controls button{padding:10px}input{flex-basis:100%}th,td{font-size:12px}}
+:root{
+  --navy:#0D2137;--navy2:#1B3A6B;--green:#2D8A5F;--green-d:#1A6645;--green-l:#E6F5EE;
+  --gold:#C97D0A;--gold-l:#FEF3DC;--blue:#1A6BC1;--blue-l:#E8F1FB;
+  --red-l:#FDEAEA;--red:#B5302A;
+  --g50:#F8FAFC;--g100:#F1F5F9;--g200:#E2E8F0;--g300:#CBD5E1;
+  --g500:#64748B;--g700:#374151;--g900:#0F172A;
+  --text:#1E293B;--soft:#64748B;--white:#FFFFFF;
+  --radius:10px;--shadow:0 1px 3px rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.05);
+  --shadow-md:0 4px 20px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:var(--g50);color:var(--text);line-height:1.6;font-size:15px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+/* ── HEADER ── */
+.top-bar{background:var(--navy);padding:10px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.top-bar .inner{max-width:1100px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.top-bar .logo{display:flex;align-items:center;gap:10px;color:var(--white)}
+.top-bar .logo .orcid-icon{background:var(--green);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;color:white}
+.top-bar .logo span{font-size:16px;font-weight:600;letter-spacing:.3px}
+.top-bar nav{display:flex;gap:6px}
+.top-bar nav a{color:rgba(255,255,255,.75);font-size:13px;padding:5px 10px;border-radius:6px;transition:.2s}
+.top-bar nav a:hover,.top-bar nav a.active{background:rgba(255,255,255,.12);color:white;text-decoration:none}
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#1A5C3A 100%);padding:40px 0 0;color:white}
+.hero .inner{max-width:1100px;margin:auto;padding:0 24px;display:flex;gap:28px;align-items:flex-end;flex-wrap:wrap}
+.avatar-wrap{flex-shrink:0}
+.avatar{width:110px;height:110px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:36px;font-weight:700;color:white;border:4px solid rgba(255,255,255,.25);letter-spacing:1px}
+.hero-info{flex:1;padding-bottom:24px}
+.hero-info h1{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;line-height:1.2;margin-bottom:6px}
+.hero-info .subtitle{font-size:15px;opacity:.88;margin-bottom:4px}
+.hero-info .affil{font-size:13px;opacity:.7;margin-bottom:14px}
+.hero-info .badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:4px 10px;border-radius:20px;font-weight:500;white-space:nowrap}
+.badge.green{background:rgba(45,138,95,.35);color:#9FE0C0;border:1px solid rgba(45,138,95,.4)}
+.badge.gray{background:rgba(255,255,255,.12);color:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.18)}
+.orcid-id-row{display:flex;align-items:center;gap:8px;margin-top:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:8px 14px;width:fit-content;cursor:pointer;transition:.2s}
+.orcid-id-row:hover{background:rgba(255,255,255,.14)}
+.orcid-id-row .oid{font-family:'Inter',monospace;font-size:14px;font-weight:600;color:#A6E3C3;letter-spacing:.5px}
+.orcid-id-row .copy-hint{font-size:11px;opacity:.6;margin-left:4px}
+.copy-toast{position:fixed;bottom:24px;right:24px;background:var(--navy);color:white;padding:10px 18px;border-radius:8px;font-size:13px;z-index:999;opacity:0;transition:opacity .3s;pointer-events:none}
+.copy-toast.show{opacity:1}
+/* ── STATS BAR ── */
+.stats-bar{background:var(--white);border-bottom:1px solid var(--g200);box-shadow:var(--shadow)}
+.stats-bar .inner{max-width:1100px;margin:auto;padding:0 24px;display:flex;gap:0;overflow-x:auto}
+.stat-item{flex:1;min-width:120px;padding:18px 20px;border-right:1px solid var(--g200);text-align:center;transition:.2s}
+.stat-item:last-child{border-right:none}
+.stat-item:hover{background:var(--g50)}
+.stat-num{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--navy2);line-height:1}
+.stat-label{font-size:11px;color:var(--soft);text-transform:uppercase;letter-spacing:.6px;margin-top:4px}
+/* ── LAYOUT ── */
+.container{max-width:1100px;margin:0 auto;padding:28px 24px;display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:start}
+/* ── SIDEBAR ── */
+.sidebar{display:flex;flex-direction:column;gap:16px;position:sticky;top:70px}
+.card{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.card-head{padding:14px 18px;border-bottom:1px solid var(--g100);display:flex;align-items:center;gap:8px;background:var(--g50)}
+.card-head h3{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;color:var(--soft)}
+.card-head i{color:var(--green);font-size:13px}
+.card-body{padding:16px 18px}
+/* Bio */
+.bio-text{font-size:13.5px;line-height:1.7;color:var(--g700)}
+/* Keywords */
+.keywords{display:flex;flex-wrap:wrap;gap:6px}
+.kw{background:var(--green-l);color:var(--green-d);font-size:12px;padding:3px 9px;border-radius:20px;font-weight:500}
+/* Links */
+.profile-link{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--g100);font-size:13px;color:var(--text);transition:.15s}
+.profile-link:last-child{border-bottom:none}
+.profile-link:hover{color:var(--blue)}
+.profile-link .icon{width:28px;height:28px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
+.profile-link .icon.orcid{background:#A6CE39;color:white}
+.profile-link .icon.scopus{background:#E9691D;color:white}
+.profile-link .icon.scholar{background:#4285F4;color:white}
+.profile-link .icon.rg{background:#40BAA8;color:white}
+.profile-link .icon.li{background:#0077B5;color:white}
+.profile-link .icon.cu{background:var(--navy2);color:white}
+.profile-link .lbl{flex:1}
+.profile-link .ext{color:var(--g300);font-size:11px}
+/* Contact */
+.contact-row{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:13px;color:var(--g700);border-bottom:1px solid var(--g100)}
+.contact-row:last-child{border-bottom:none}
+.contact-row i{color:var(--green);width:16px;text-align:center;flex-shrink:0}
+/* ── MAIN CONTENT ── */
+.main{min-width:0}
+/* Tabs */
+.tabs{background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin-bottom:20px}
+.tab-nav{display:flex;overflow-x:auto;border-bottom:1px solid var(--g200);background:var(--g50)}
+.tab-btn{padding:14px 18px;font-size:13px;font-weight:500;color:var(--soft);border:none;background:none;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent;transition:.2s;display:flex;align-items:center;gap:6px}
+.tab-btn:hover{color:var(--navy2)}
+.tab-btn.active{color:var(--green-d);border-bottom-color:var(--green);background:var(--white)}
+.tab-pane{display:none;padding:24px}
+.tab-pane.active{display:block}
+/* Section within pane */
+.pane-sec{margin-bottom:32px}
+.pane-sec:last-child{margin-bottom:0}
+.pane-sec h2{font-size:17px;font-weight:700;color:var(--navy2);margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid var(--green-l);display:flex;align-items:center;gap:8px}
+.pane-sec h2 i{color:var(--green);font-size:16px}
+/* Publication cards */
+.pub-controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+.pub-search{flex:1;min-width:200px;position:relative}
+.pub-search input{width:100%;padding:9px 12px 9px 36px;border:1px solid var(--g200);border-radius:8px;font-size:13px;outline:none;font-family:'Inter',sans-serif;transition:.2s}
+.pub-search input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(45,138,95,.1)}
+.pub-search i{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--soft);font-size:13px}
+.filter-grp{display:flex;flex-wrap:wrap;gap:6px}
+.filt{padding:6px 12px;border-radius:20px;font-size:12px;font-weight:500;border:1px solid var(--g200);background:var(--white);cursor:pointer;transition:.2s;color:var(--soft)}
+.filt:hover{border-color:var(--green);color:var(--green-d)}
+.filt.active{background:var(--green);color:white;border-color:var(--green)}
+.pub-sort{padding:7px 12px;border-radius:8px;border:1px solid var(--g200);font-size:12px;font-family:'Inter',sans-serif;outline:none;color:var(--g700);background:white;cursor:pointer}
+.pub-card{background:var(--white);border:1px solid var(--g200);border-radius:10px;padding:18px;margin-bottom:12px;transition:.2s;border-left:4px solid transparent}
+.pub-card:hover{box-shadow:var(--shadow-md);border-left-color:var(--green)}
+.pub-card.q1{border-left-color:#2D8A5F}
+.pub-card.q2{border-left-color:#1A6BC1}
+.pub-card.review{border-left-color:#C97D0A}
+.pub-card.conf{border-left-color:#7C3AED}
+.pub-top{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:flex-start}
+.pub-badges{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.pub-badge{font-size:11px;font-weight:600;padding:2px 8px;border-radius:12px;white-space:nowrap}
+.pb-q1{background:var(--green-l);color:var(--green-d)}
+.pb-q2{background:var(--blue-l);color:var(--navy2)}
+.pb-review{background:var(--gold-l);color:var(--gold)}
+.pb-conf{background:#F3F0FF;color:#6D28D9}
+.pb-prep{background:#FFF7ED;color:#C2410C}
+.pb-if{background:var(--g100);color:var(--g700)}
+.pb-year{background:var(--g50);color:var(--soft);border:1px solid var(--g200)}
+.pub-title{font-size:14.5px;font-weight:600;color:var(--g900);line-height:1.4;margin-bottom:6px}
+.pub-authors{font-size:12.5px;color:var(--soft);margin-bottom:5px;font-style:italic}
+.pub-authors strong{color:var(--navy2);font-style:normal;font-weight:600}
+.pub-journal{font-size:12.5px;color:var(--g700);margin-bottom:10px}
+.pub-journal b{color:var(--text)}
+.pub-actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn-sm{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:5px 11px;border-radius:6px;border:1px solid var(--g200);background:white;cursor:pointer;font-family:'Inter',sans-serif;color:var(--g700);transition:.15s}
+.btn-sm:hover{background:var(--g50);border-color:var(--g300)}
+.btn-sm.primary{background:var(--green-l);border-color:var(--green);color:var(--green-d)}
+.btn-sm.primary:hover{background:var(--green);color:white}
+.pub-count{font-size:13px;color:var(--soft);margin-bottom:14px;font-style:italic}
+/* Timeline */
+.timeline{position:relative;padding-left:24px}
+.timeline::before{content:'';position:absolute;left:6px;top:6px;bottom:0;width:2px;background:var(--g200)}
+.tl-item{position:relative;margin-bottom:24px}
+.tl-dot{position:absolute;left:-24px;top:5px;width:14px;height:14px;border-radius:50%;border:2px solid var(--white);box-shadow:0 0 0 2px var(--green);background:var(--green)}
+.tl-dot.past{background:var(--g300);box-shadow:0 0 0 2px var(--g300)}
+.tl-dot.plan{background:var(--gold-l);box-shadow:0 0 0 2px var(--gold)}
+.tl-card{background:var(--g50);border:1px solid var(--g200);border-radius:8px;padding:14px 16px}
+.tl-card:hover{box-shadow:var(--shadow)}
+.tl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.tl-title{font-weight:600;font-size:14px;color:var(--navy2)}
+.tl-date{font-size:12px;color:var(--soft);white-space:nowrap;background:var(--g100);padding:2px 8px;border-radius:12px}
+.tl-org{font-size:13px;color:var(--soft);font-style:italic;margin-bottom:6px}
+.tl-details{font-size:13px;color:var(--g700);line-height:1.6}
+.tl-bul{margin-left:14px;list-style:disc;color:var(--soft)}
+.tl-bul li{margin-bottom:2px;font-size:12.5px}
+/* Skills */
+.skill-grp{margin-bottom:18px}
+.skill-grp-title{font-size:13px;font-weight:600;color:var(--navy2);margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.skill-grp-title i{color:var(--green)}
+.skill-pills{display:flex;flex-wrap:wrap;gap:7px}
+.skill-pill{font-size:12.5px;padding:5px 12px;border-radius:20px;font-weight:500}
+.sp-research{background:var(--green-l);color:var(--green-d);border:1px solid #A8D5BB}
+.sp-software{background:var(--blue-l);color:#1A5DA0;border:1px solid #A8C8EE}
+.sp-lang{background:var(--gold-l);color:var(--gold);border:1px solid #ECC88A}
+.sp-tool{background:var(--g100);color:var(--g700);border:1px solid var(--g200)}
+/* Review table */
+.review-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.review-table th{background:var(--g50);padding:10px 14px;text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--soft);font-weight:600;border-bottom:2px solid var(--g200)}
+.review-table td{padding:10px 14px;border-bottom:1px solid var(--g100);vertical-align:middle}
+.review-table tr:last-child td{border-bottom:none}
+.review-table tr:hover td{background:var(--g50)}
+.review-count{display:inline-flex;align-items:center;justify-content:center;background:var(--green-l);color:var(--green-d);font-weight:700;font-size:12px;width:26px;height:26px;border-radius:50%}
+.pub-toggle{background:none;border:none;color:var(--blue);font-size:12px;cursor:pointer;padding:0;font-family:'Inter',sans-serif;display:flex;align-items:center;gap:4px}
+.pub-toggle:hover{text-decoration:underline}
+.pub-abstract{display:none;font-size:13px;color:var(--g700);line-height:1.6;margin-top:10px;padding:12px;background:var(--g50);border-radius:6px;border-left:3px solid var(--green)}
+.pub-abstract.open{display:block}
+/* Responsive */
+@media(max-width:760px){
+  .container{grid-template-columns:1fr}
+  .sidebar{position:static}
+  .hero .inner{flex-direction:column;align-items:flex-start}
+  .stat-label{font-size:10px}
+  .stat-num{font-size:22px}
+}
+body{font-family:Inter,Arial,sans-serif;background:#f1f5f9}
+.top-bar .inner,.container,.stats-bar .inner,.hero .inner{max-width:1210px}
+.top-bar{position:relative}.top-bar .logo span{font-family:Georgia,serif;font-size:20px}
+.hero{background:linear-gradient(113deg,#102842,#193f6a 55%,#116456);padding:0;position:relative;overflow:hidden}
+.hero .inner{position:relative;padding-block:32px;align-items:center;gap:32px}
+.hero-info{padding:0;min-width:0}
+.hero-info h1{font-family:Georgia,serif;font-size:clamp(28px,3.45vw,46px);letter-spacing:-1px;margin:6px 0 12px}
+.hero-info p{color:#e0ecf5;font-size:15px;margin:3px 0}
+.hero-info small{font-size:11px;font-weight:bold;letter-spacing:2px;color:#91e7c3}
+.avatar{height:172px;width:172px;border:5px solid white;box-shadow:0 0 0 7px #ffffff26;position:relative;overflow:hidden}
+.avatar img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;object-position:center 30%}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.links a{font-weight:500;font-size:13px;padding:7px 12px;border:1px solid #ffffff59;border-radius:6px;background:#11335888;color:white}
+.links a:first-child,.links a:hover{color:#103753;background:white;text-decoration:none}
+.stats-bar .inner{display:grid;grid-template-columns:repeat(6,1fr)}
+.stat-item{min-width:0;padding:17px 3px}.stat-num{font: bold 30px Georgia}.stat-label{color:#476078}
+.stat-item:nth-child(n+4) .stat-num{color:#167154}
+.container{grid-template-columns:278px minmax(0,1fr);gap:22px;padding-top:22px}
+.sidebar{position:static}.tab-nav{flex-wrap:wrap;background:white}.tab-btn{flex:auto;justify-content:center;font:600 13px Arial;padding:15px 9px;cursor:pointer;color:#38506a}
+.tab-btn.active{background:#e8f6ef}.card-head{background:white}.card-head h3{color:#1b395b}
+.entry{border-top:1px solid #dce6ed;padding:17px 0;overflow-wrap:anywhere}
+.entry h3{font-size:16px;line-height:1.45;margin:5px 0;font-weight:600;color:#18395c}
+.entry h3 a{color:inherit}
+.entry p,#results>p,.note{font-size:13px;color:#4b6077}
+.entry small{color:#186b52;font-size:12px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:9px;font-size:12px;color:#516a80}
+.meta a,.meta button{border:0;background:#edf4fb;color:#135a97;font:600 12px Arial;cursor:pointer;padding:6px 10px;border-radius:5px}
+.controls,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px;justify-content:space-between}
+.controls button,.controls input,.controls select,.allpapers{padding:9px 10px;font:14px Arial;border-radius:6px;border:1px solid #cdd9df;color:#143b5d;background:white;cursor:pointer}
+.controls button[aria-pressed=true],.allpapers{background:#135844;color:white;border-color:#135844}
+.controls input{flex:1;min-width:150px;cursor:text}.row h2{margin:0;font: bold 25px Georgia;color:#173452}
+#count{font-size:13px;color:#435e76}
+.entry table{width:100%;border-collapse:collapse;margin:12px 0;table-layout:fixed;font-size:14px}
+.entry th,.entry td{padding:7px 5px;text-align:left;border-bottom:1px solid #ddd}.entry th{background:#eff4fa}
+footer{padding:0 5% 30px;text-align:center;color:#495e73;font-size:13px}
+summary{cursor:pointer}.note{margin-top:12px}.hero svg{position:absolute;right:-24px;top:0;height:100%;opacity:.23;pointer-events:none}
+@media(max-width:1040px){.hero svg{display:none}.container{grid-template-columns:240px minmax(0,1fr)}.tab-btn i{display:none}.contact-row{overflow-wrap:anywhere}}
+@media(max-width:800px){
+.top-bar nav a:nth-child(n+3){display:none}.top-bar .inner{padding:0 14px}.top-bar nav a{padding:5px;font-size:12px}.top-bar .logo span{font-size:16px}
+.container{display:flex;flex-direction:column;padding:15px 10px}.main,.sidebar{width:100%}.main{order:-1}.sidebar{gap:12px}.tabs{margin:0}
+.hero .inner{flex-direction:column;align-items:center;text-align:center;padding:22px 14px;gap:15px}.avatar{width:118px;height:118px}
+.hero-info p{font-size:13px}.hero-info small{font-size:10px;letter-spacing:1px}.hero-info h1{font-size:clamp(22px,6.3vw,32px)}
+.links{justify-content:center;gap:5px;margin-top:12px}.links a{padding:5px 7px;font-size:12px}
+.stats-bar .inner{grid-template-columns:repeat(3,1fr);padding:0}.stat-item{padding:9px 0;border-bottom:1px solid #eef1f4}.stat-num{font-size:23px}.stat-label{font-size:10px}
+.tab-btn{padding:11px 6px;font-size:12px}.tab-pane{padding:16px;overflow-wrap:anywhere}.entry h3{font-size:15px}.controls input{flex-basis:55%}
+.review-table{table-layout:fixed}.review-table td,.review-table th,.entry td,.entry th{padding:5px 3px;font-size:12px}
+}
+.entry h3 a:hover{text-decoration:underline}.avatar img[hidden]{display:none}
+@media(max-width:480px){.tab-nav{display:grid;grid-template-columns:repeat(4,1fr)}.tab-btn{font-size:11px;padding-inline:3px;white-space:normal}.tab-btn:nth-child(5){grid-column:span 2}}
 </style>
-<header><nav><b>A<span>.</span> Elsawy Khalil</b><a href="#library">Publications</a><a href="#about">Background</a><a href="mailto:elsawy@hit.edu.cn">Contact ↗</a></nav>
-<section><div><small>Electrical power engineering</small><h1>Abdelmonem<br>Elsawy Khalil</h1>
-<p><strong>Postdoctoral Fellow</strong> · Harbin Institute of Technology, Shenzhen</p><p><strong>Assistant Professor</strong> · Cairo University</p>
-<div class="links"><a href="https://scholar.google.com/citations?user=HMRNXk0AAAAJ">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-6765-6683">ORCID ↗</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57153447400">Scopus ↗</a><a href="https://www.linkedin.com/in/abdelmonem-elsawy-45490580">LinkedIn ↗</a><a href="https://www.researchgate.net/profile/A-Elsawy-Khalil">ResearchGate ↗</a></div></div>
-<svg viewBox="0 0 460 280" role="img" aria-label="Illustrative damped frequency and voltage responses, not measured data"><defs><pattern id="grid" width="32" height="26" patternUnits="userSpaceOnUse"><path d="M32 0H0V26" fill="none" stroke="#28505d"/></pattern></defs>
-<rect y="26" width="460" height="208" fill="url(#grid)"/><path d="M0 130H460" stroke="#7797a2" stroke-dasharray="4 5"/>
-<g fill="none" stroke-width="3" stroke-linecap="round"><path stroke="#78efd3" d="M2 130H45C57 130 60 216 99 216S153 80 202 92S248 158 287 149S327 113 361 123S396 135 458 130"/><path stroke="#f9bf72" d="M2 130H45C63 130 65 46 101 46S148 167 186 163S230 106 268 116S303 144 342 134S395 129 458 130"/></g>
-<g font-family="monospace" font-size="13"><text x="0" y="15" fill="#b0cad1">MICROGRID CONTROL</text><text x="0" y="263" fill="#78efd3">● Frequency</text><text x="135" y="263" fill="#f9bf72">● Voltage</text><text x="458" y="263" text-anchor="end" fill="#b0cad1">Illustrative response</text></g></svg>
-</section></header>
-<main><div class="stats" id="stats"></div>
-<div id="library"><small>Research archive</small><div class="line"><h2>Publications</h2><span id="count" aria-live="polite"></span></div>
+</head>
+<body>
+
+<!-- ── TOP BAR ── -->
+<header class="top-bar">
+  <div class="inner">
+    <div class="logo">
+<span>A. Elsawy Khalil</span></div>    <nav>
+      <a href="#" class="active" onclick="switchTab('overview');return false">Overview</a>
+      <a href="#" onclick="switchTab('publications');return false">Publications</a>
+      <a href="#" onclick="switchTab('employment');return false">Employment</a>
+      <a href="#" onclick="switchTab('research');return false">Research</a>
+      <a href="#" onclick="switchTab('skills');return false">Skills</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<div class="hero">
+
+<svg viewBox="0 0 320 280" fill="none" stroke="#caffe6" stroke-width="1.5" aria-hidden="true">
+<g id="mill"><path d="M148 276L153 105H157L162 276Z M155 105Q145 94 155 6Q161 64 155 105Z" fill="#caffe6"/>
+<path id="blade" d="M155 105Q145 94 155 6Q161 64 155 105Z" fill="#caffe6"/>
+<use href="#blade" transform="rotate(120 155 105)"/><use href="#blade" transform="rotate(240 155 105)"/><circle cx="155" cy="105" r="5" fill="white"/></g>
+<use href="#mill" transform="translate(164 120) scale(.57)"/><path d="M0 280 Q200 240 320 263"/></svg>
+<div class="inner"><div class="avatar-wrap"><div class="avatar">AEK<img alt="Dr. Abdelmonem Elsawy Khalil" referrerpolicy="no-referrer" onerror="if(!this.dataset.retry){this.dataset.retry='yes';this.src='https://scholar.google.com/citations?view_op=view_photo&amp;user=HMRNXk0AAAAJ'}else this.hidden=true" src="https://i1.rgstatic.net/ii/profile.image/11431281257538320-1719837835932_Q512/A-Elsawy-Khalil.jpg"></div></div>
+<div class="hero-info"><small>ELECTRICAL POWER ENGINEERING</small><h1>Dr. Abdelmonem Elsawy Khalil</h1>
+<p><strong>Postdoctoral Fellow</strong> · Harbin Institute of Technology, Shenzhen, China</p>
+<p><strong>Assistant Professor</strong> · Cairo University, Egypt</p>
+<div class="links"><a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=HMRNXk0AAAAJ">Google Scholar ↗</a><a target="_blank" rel="noopener noreferrer" href="https://orcid.org/0000-0002-6765-6683">ORCID ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.scopus.com/authid/detail.uri?authorId=57153447400">Scopus ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/abdelmonem-elsawy-45490580">LinkedIn ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.researchgate.net/profile/A-Elsawy-Khalil">ResearchGate ↗</a></div></div></div></div>
+<div class="stats-bar"><div class="inner" id="stats"></div></div>
+<!-- ── MAIN LAYOUT ── -->
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="card">
+      <div class="card-head"><i class="fas fa-user-circle"></i><h3>Biography</h3></div>
+      <div class="card-body">
+<p class="bio-text">I study how isolated microgrids can keep frequency and voltage stable as renewable generation and electricity demand change. My research combines fractional-order control, optimization and energy storage.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><i class="fas fa-tags"></i><h3>Research Keywords</h3></div>
+      <div class="card-body">
+        <div class="keywords">
+          <span class="kw">Load Frequency Control</span>
+          <span class="kw">Automatic Voltage Regulation</span>
+          <span class="kw">Isolated Microgrids</span>
+          <span class="kw">Fractional-Order Control</span>
+          <span class="kw">Renewable Energy</span>
+          <span class="kw">LADRC</span>
+          <span class="kw">Metaheuristic Optimization</span>
+          <span class="kw">AI-EMS</span>
+          <span class="kw">PV / Wind / BESS</span>
+          <span class="kw">Virtual Inertia</span>
+          <span class="kw">MATLAB/Simulink</span>
+          <span class="kw">UCCMF</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><i class="fas fa-external-link-alt"></i><h3>Academic Profiles</h3></div>
+      <div class="card-body" style="padding:10px 18px">
+        <a class="profile-link" href="https://orcid.org/0000-0002-6765-6683" target="_blank" rel="noopener noreferrer">
+          <div class="icon orcid">iD</div>
+          <div class="lbl"><div style="font-weight:500">ORCID</div><div style="font-size:11px;color:var(--soft)">0000-0002-6765-6683</div></div>
+          <i class="fas fa-external-link-alt ext"></i>
+        </a>
+        <a class="profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=57153447400" target="_blank" rel="noopener noreferrer">
+          <div class="icon scopus"><i class="fas fa-book"></i></div>
+          <div class="lbl"><div style="font-weight:500">Scopus</div><div style="font-size:11px;color:var(--soft)">ID: 57153447400</div></div>
+          <i class="fas fa-external-link-alt ext"></i>
+        </a>
+        <a class="profile-link" href="https://scholar.google.com/citations?user=HMRNXk0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+          <div class="icon scholar"><i class="fab fa-google"></i></div>
+          <div class="lbl"><div style="font-weight:500">Google Scholar</div><div style="font-size:11px;color:var(--soft)">View citations</div></div>
+          <i class="fas fa-external-link-alt ext"></i>
+        </a>
+        <a class="profile-link" href="https://www.researchgate.net/profile/A-Elsawy-Khalil" target="_blank" rel="noopener noreferrer">
+          <div class="icon rg" style="font-weight:700;font-size:11px">RG</div>
+          <div class="lbl"><div style="font-weight:500">ResearchGate</div><div style="font-size:11px;color:var(--soft)">A-Elsawy-Khalil</div></div>
+          <i class="fas fa-external-link-alt ext"></i>
+        </a>
+        <a class="profile-link" href="https://scholar.cu.edu.eg/?q=elsawy/" target="_blank" rel="noopener noreferrer">
+          <div class="icon cu" style="font-size:10px;font-weight:700">CU</div>
+          <div class="lbl"><div style="font-weight:500">Cairo University</div><div style="font-size:11px;color:var(--soft)">Faculty profile</div></div>
+          <i class="fas fa-external-link-alt ext"></i>
+        </a>
+        <a class="profile-link" href="https://www.linkedin.com/in/abdelmonem-elsawy-45490580/" target="_blank" rel="noopener noreferrer">
+          <div class="icon li"><i class="fab fa-linkedin-in"></i></div>
+          <div class="lbl"><div style="font-weight:500">LinkedIn</div><div style="font-size:11px;color:var(--soft)">abdelmonemelsawy</div></div>
+          <i class="fas fa-external-link-alt ext"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><i class="fas fa-address-card"></i><h3>Contact</h3></div>
+      <div class="card-body" style="padding:10px 18px">
+        <div class="contact-row"><i class="fas fa-envelope"></i><a href="mailto:elsawy2020@eng.cu.edu.eg">elsawy2020@eng.cu.edu.eg</a></div>
+<div class="contact-row"><a href="mailto:elsawy@hit.edu.cn">elsawy@hit.edu.cn</a></div>      </div>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+    <div class="tabs">
+      <div class="tab-nav" aria-label="Academic sections">
+        <button class="tab-btn active" onclick="switchTab('overview')"><i class="fas fa-th-large"></i>Overview</button>
+        <button class="tab-btn" onclick="switchTab('publications')"><i class="fas fa-file-alt"></i>Publications</button>
+        <button class="tab-btn" onclick="switchTab('employment')"><i class="fas fa-briefcase"></i>Career</button>
+        <button class="tab-btn" onclick="switchTab('research')"><i class="fas fa-flask"></i>Research</button>
+        <button class="tab-btn" onclick="switchTab('teaching')"><i class="fas fa-chalkboard-teacher"></i>Teaching</button>
+        <button class="tab-btn" onclick="switchTab('reviews')"><i class="fas fa-clipboard-check"></i>Reviews</button>
+        <button class="tab-btn" onclick="switchTab('skills')"><i class="fas fa-tools"></i>Skills</button>
+      </div>
+
+      <!-- ── OVERVIEW TAB ── -->
+      <div class="tab-pane active" id="tab-overview">
+
+<div class="row"><h2>Recent publications</h2><button class="allpapers" onclick="switchTab('publications')">View all papers →</button></div>
+<div id="recent"></div></div>
+<div class="tab-pane" id="tab-publications"><div class="row"><h2 id="sectionTitle">Publications</h2><span id="count" aria-live="polite"></span></div>
 <div class="controls"><button aria-pressed="true">All</button><button>Journal</button><button>Conference</button><button>Journal metrics</button><input type="search" aria-label="Search publications" placeholder="Search title, author, journal or DOI"><select aria-label="Publication year"><option value="">All years</option></select></div>
 <div id="results"></div></div>
-<aside id="about"><div><small>Research & teaching</small><h3>Power systems and microgrids</h3><p>I study how low-inertia microgrids can maintain frequency and voltage when demand or renewable generation changes. My work combines fractional-order control, optimization and energy storage.</p><p>At Cairo University, I teach power systems, renewable energy integration and control engineering, and supervise graduate research.</p><p>MATLAB / Simulink · HOMER Pro · PVsyst · ETAP · PSCAD · DIgSILENT</p></div>
-<div><small>Education · Cairo University</small><h3>Electrical power engineering</h3><p><b>Ph.D. · 2024</b> (defended December 2023)<br>Enhancing the Load Frequency Controllers of Low Inertia Isolated Microgrids</p><p><b>M.Sc. · 2017</b><br>Centralized Self Restoration of Electric Distribution Systems</p><p><b>B.Sc. · 2012</b></p></div></aside>
-</main><footer><div class="line"><a href="mailto:elsawy@hit.edu.cn">elsawy@hit.edu.cn</a><a href="mailto:elsawy2020@eng.cu.edu.eg">elsawy2020@eng.cu.edu.eg</a><a href="https://scholar.cu.edu.eg/?q=elsawy/">Cairo University profile ↗</a></div><details><summary>Data sources and last successful updates</summary><p id="status"></p></details></footer>
+      <!-- ── EMPLOYMENT TAB ── -->
+      <div class="tab-pane" id="tab-employment">
+        <div class="pane-sec">
+          <h2><i class="fas fa-briefcase"></i>Employment History</h2>
+          <div class="timeline" id="emp-timeline"></div>
+        </div>
+        <div class="pane-sec">
+          <h2><i class="fas fa-graduation-cap"></i>Education</h2>
+          <div class="timeline" id="edu-timeline"></div>
+        </div>
+      </div>
+
+      <!-- ── RESEARCH TAB ── -->
+      <div class="tab-pane" id="tab-research">
+        <div id="research-content"></div>
+      </div>
+
+      <!-- ── TEACHING TAB ── -->
+      <div class="tab-pane" id="tab-teaching">
+        <div class="pane-sec">
+          <h2><i class="fas fa-chalkboard-teacher"></i>Courses Taught</h2>
+          <div id="courses-list"></div>
+        </div>
+        <div class="pane-sec">
+          <h2><i class="fas fa-flask"></i>Laboratory Supervision</h2>
+          <div id="labs-list"></div>
+        </div>
+        <div class="pane-sec">
+          <h2><i class="fas fa-user-graduate"></i>Student Supervision</h2>
+          <div id="supervision-list"></div>
+        </div>
+      </div>
+
+      <!-- ── REVIEWS TAB ── -->
+      <div class="tab-pane" id="tab-reviews">
+        <div class="pane-sec">
+          <h2><i class="fas fa-clipboard-check"></i>Peer Review Activities</h2>
+          <table class="review-table">
+            <thead><tr><th>Journal / Conference</th><th>Publisher</th><th>Reviews</th></tr></thead>
+            <tbody id="review-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── SKILLS TAB ── -->
+      <div class="tab-pane" id="tab-skills">
+        <div id="skills-content"></div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<footer><p id="stamp"></p><details><summary>Data sources and last successful updates</summary><p id="status"></p></details></footer>
 <script>
+const EMPLOYMENT = [
+  {title:'Postdoctoral Researcher',org:'Harbin Institute of Technology, Shenzhen (HITSZ), School of Robotics and Advanced Manufacturing, China',date:'Oct 2025 – Present',dot:'current',
+   details:['Supervisor: Associate Professor Zhang Xian','Research proposal approved Dec 11, 2025 — UCCMF framework development','Funded through Cairo University international scientific mission program']},
+  {title:'Adjunct Assistant Professor',org:'British University in Egypt (BUE), Faculty of Energy and Environmental Engineering',date:'Sep 2024 – Present',dot:'current',details:[]},
+  {title:'Adjunct Assistant Professor',org:'Future University in Egypt (FUE), Faculty of Engineering and Technology',date:'Sep 2024 – Present',dot:'current',details:[]},
+  {title:'Adjunct Assistant Professor',org:'Ahram Canadian University (ACU), Faculty of Engineering',date:'Feb 2024 – Present',dot:'current',details:[]},
+  {title:'Lecturer (Assistant Professor) of Electrical Power Engineering',org:'Cairo University, Faculty of Engineering, Electrical Power & Machines Dept.',date:'Dec 2023 – Present',dot:'current',
+   details:['Supervising 2 Ph.D. students and 4+ M.Sc. students','Co-authored 3 conference papers with supervised undergraduate students']},
+  {title:'Assistant Lecturer',org:'Cairo University, Faculty of Engineering',date:'Feb 2017 – Dec 2023',dot:'past',details:['Delivered lectures and supervised laboratories across power engineering courses']},
+  {title:'Teaching Assistant',org:'Cairo University, Faculty of Engineering',date:'Dec 2012 – Feb 2017',dot:'past',details:['Lab supervision and course assistance in power engineering programs']},
+  {title:'Trainee Engineer — Power Plant Operation & Maintenance',org:'South Station Training Center, Egypt',date:'Jul – Oct 2011',dot:'past',details:['Steam, gas, and combined cycle power plants; boilers, turbines, generators']},
+];
+const EDUCATION = [
+  {title:'Doctor of Philosophy (Ph.D.) in Electrical Power Engineering',org:'Cairo University, Faculty of Engineering, Egypt',date:'2024 (defended December 2023)',dot:'past',
+   details:['Thesis: Enhancing the Load Frequency Controllers of Low-Inertia Isolated Microgrids','Supervised by Prof. Doaa Khalil Ibrahim']},
+  {title:'Master of Science (M.Sc.) in Electrical Power Engineering',org:'Cairo University, Faculty of Engineering, Egypt',date:'February 2017',dot:'past',
+   details:['Thesis: Centralized Self-Restoration of Electric Distribution Systems']},
+  {title:'Bachelor of Science (B.Sc.) in Electrical Power Engineering',org:'Cairo University, Faculty of Engineering, Egypt',date:'May 2012',dot:'past',details:[]},
+];
+const RESEARCH_PROJECTS = [
+  {title:'Unified Coordinated Control and Management Framework (UCCMF)',period:'2025–Present',
+   desc:'Four-layer integrated control framework for grid-forming isolated microgrids: (1) LFC-AVR coordinated control, (2) LADRC disturbance rejection, (3) Adaptive Virtual Inertia Control (AVIC), and (4) AI-driven Energy Management System (AI-EMS). Research proposal officially approved at HITSZ, December 2025.',tag:'Active — HITSZ'},
+  {title:'Sigmoid-Based Adaptive PID & FPID Controllers (SPID/SFPID)',period:'2025–Present',
+   desc:'Design and mathematical validation of sigmoid-based variable-structure PID and fractional-PID controllers for combined LFC+AVR. Uses Improved Grey Wolf Optimizer (I-GWO). Includes fair-bound comparison methodology against published controllers.',tag:'Active'},
+  {title:'Fractional-Order Control for Low-Inertia Isolated Microgrids',period:'2020–Present',
+   desc:'Cascaded fractional-order PID controllers for LFC in isolated microgrids with PV, wind, fuel cells, and BESS. Multi-objective optimization using dandelion optimizer and artificial rabbits optimizer.',tag:'Published'},
+  {title:'Comprehensive Survey: FO Techniques in Renewable Energy Microgrids',period:'2024–2026',
+   desc:'International survey spanning FO modeling, control, and forecasting. PRISMA methodology. Collaboration with Prof. J.M. Guerrero (Aalborg), HITSZ, SZU, Zhejiang University. Published in RSER.',tag:'Published — RSER'},
+  {title:'LLM-Enhanced Deep Reinforcement Learning for Voltage Control',period:'2025–Present',
+   desc:'Integration of large language models with DRL agents for real-time voltage control in active distribution networks. Joint work between HITSZ and Zhejiang University. Published in Energy Conversion and Economics.',tag:'Published'},
+  {title:'Techno-Economic Analysis of Hybrid Microgrids',period:'2023–2024',
+   desc:'Techno-economic and environmental analysis of hybrid diesel/PV/wind/BESS microgrids for industrial and remote Egyptian applications. Co-supervised undergraduate research, resulting in 3 MEPCON 2024 publications.',tag:'Published — MEPCON 2024'},
+];
+const COURSES = [
+  'Electric Circuits Analysis — DC, AC, and Advanced levels',
+  'Electric Power Systems and Energy Conversion (power plant operation, solar cell design, protection)',
+  'Electrical Installations — Low and Medium Voltage; Lighting System Design',
+  'Analog and Digital Measurements',
+  'Electric Drives and Power Electronics',
+  'Automatic Control Engineering',
+  'Power System Protection',
+];
+const LABS = [
+  'Circuit Breaker Testing — Molded Case Micro-Logic Circuit Breakers',
+  'SEPAM S40 Substation Protective Relays (Schneider Electric)',
+  'SEL421 Protective Relays',
+  'Grid-Tied and Isolated Photovoltaic Systems',
+  'DC/AC Motor Speed Control, Starting Methods, Braking, and Special Machines',
+];
+const SUPERVISION = [
+  {level:'Ph.D. (2 students)',items:['Student 1: Optimal sizing and placement of DERs in active distribution networks — extracted Q1 paper under review','Student 2: Demand response integration with energy management in isolated microgrids — initial research stage']},
+  {level:'M.Sc. (4+ students)',items:['Hybrid microgrid energy management with diesel, PV, wind, and BESS','Traction system integration with PV and traditional power sources','Self-restoration of active distribution networks via optimal reconfiguration','Combined voltage and frequency regulation for isolated microgrids']},
+  {level:'Undergraduate Projects',items:['Supervised multiple graduation projects in techno-economic microgrid optimization, PV capacity planning, and advanced energy management','Co-authored and published 3 papers with supervised students at MEPCON 2024']},
+];
+const REVIEWS = [
+  {j:'IEEE Access',pub:'IEEE',n:2},
+  {j:'ISA Transactions',pub:'Elsevier',n:2},
+  {j:'Computers & Electrical Engineering',pub:'Elsevier',n:5},
+  {j:'Electric Power Components and Systems',pub:'Taylor & Francis',n:5},
+  {j:'Electric Power Systems Research',pub:'Elsevier',n:2},
+  {j:'Energy Reports',pub:'Elsevier',n:1},
+  {j:'Ain Shams Engineering Journal',pub:'Elsevier',n:3},
+  {j:'MEPCON International Conference',pub:'IEEE',n:10},
+];
+function renderTimeline(data, containerId) {
+  document.getElementById(containerId).innerHTML = data.map(item=>`
+    <div class="tl-item">
+      <div class="tl-dot ${item.dot||'current'}"></div>
+      <div class="tl-card">
+        <div class="tl-top">
+          <div class="tl-title">${item.title}</div>
+          <div class="tl-date">${item.date}</div>
+        </div>
+        <div class="tl-org">${item.org}</div>
+        ${item.details.length?`<ul class="tl-bul">${item.details.map(d=>`<li>${d}</li>`).join('')}</ul>`:''}
+      </div>
+    </div>`).join('');
+}
+
+function renderResearch() {
+  document.getElementById('research-content').innerHTML = `
+    <div class="pane-sec"><h2><i class="fas fa-project-diagram"></i>Research Projects</h2>
+    ${RESEARCH_PROJECTS.map(r=>`
+      <div style="border:1px solid var(--g200);border-radius:10px;padding:16px 18px;margin-bottom:12px;background:var(--white);border-left:4px solid var(--green)">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+          <div style="font-weight:600;font-size:14px;color:var(--navy2)">${r.title}</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <span style="font-size:11px;background:var(--green-l);color:var(--green-d);padding:2px 8px;border-radius:10px;font-weight:500">${r.tag}</span>
+            <span style="font-size:11px;background:var(--g100);color:var(--soft);padding:2px 8px;border-radius:10px">${r.period}</span>
+          </div>
+        </div>
+        <div style="font-size:13px;color:var(--g700);line-height:1.6">${r.desc}</div>
+      </div>`).join('')}
+    </div>`;
+}
+
+function renderTeaching() {
+  document.getElementById('courses-list').innerHTML = `<ul style="list-style:none;padding:0">${COURSES.map(c=>`
+    <li style="padding:10px 14px;border-bottom:1px solid var(--g100);font-size:13.5px;display:flex;align-items:center;gap:10px">
+      <i class="fas fa-check-circle" style="color:var(--green);font-size:13px;flex-shrink:0"></i>${c}</li>`).join('')}</ul>`;
+  document.getElementById('labs-list').innerHTML = `<ul style="list-style:none;padding:0">${LABS.map(l=>`
+    <li style="padding:10px 14px;border-bottom:1px solid var(--g100);font-size:13.5px;display:flex;align-items:center;gap:10px">
+      <i class="fas fa-microscope" style="color:var(--blue);font-size:13px;flex-shrink:0"></i>${l}</li>`).join('')}</ul>`;
+  document.getElementById('supervision-list').innerHTML = SUPERVISION.map(s=>`
+    <div style="margin-bottom:16px">
+      <div style="font-weight:600;font-size:14px;color:var(--navy2);margin-bottom:8px;display:flex;align-items:center;gap:6px">
+        <i class="fas fa-users" style="color:var(--green)"></i>${s.level}</div>
+      <ul style="list-style:none;padding:0">${s.items.map(i=>`
+        <li style="padding:8px 14px;border-bottom:1px solid var(--g100);font-size:13px;color:var(--g700);display:flex;align-items:flex-start;gap:8px">
+          <i class="fas fa-arrow-right" style="color:var(--soft);font-size:11px;margin-top:3px;flex-shrink:0"></i>${i}</li>`).join('')}
+      </ul></div>`).join('');
+}
+
+function renderReviews() {
+  document.getElementById('review-tbody').innerHTML = REVIEWS.map((r,i)=>`
+    <tr>
+      <td style="font-weight:500">${r.j}</td>
+      <td style="color:var(--soft)">${r.pub}</td>
+      <td><span class="review-count">${r.n}</span></td>
+    </tr>`).join('');
+}
+
+function renderSkills() {
+  document.getElementById('skills-content').innerHTML = `
+    <div class="pane-sec"><h2><i class="fas fa-brain"></i>Technical Skills & Software</h2>
+      <div class="skill-grp">
+        <div class="skill-grp-title"><i class="fas fa-network-wired"></i>Research Specializations</div>
+        <div class="skill-pills">
+          ${['Load Frequency Control (LFC)','Automatic Voltage Regulation (AVR)','LADRC','Fractional-Order Control','Adaptive Virtual Inertia (AVIC)','Metaheuristic Optimization','Microgrid Design','Renewable Energy Integration','AI-driven Energy Management','Power System Stability','Power System Protection'].map(s=>`<span class="skill-pill sp-research">${s}</span>`).join('')}
+        </div>
+      </div>
+      <div class="skill-grp">
+        <div class="skill-grp-title"><i class="fas fa-desktop"></i>Simulation & Software</div>
+        <div class="skill-pills">
+          ${['MATLAB/Simulink (Advanced)','HOMER Pro','PVSyst','ETAP','PSCAD','DIgSILENT PowerFactory'].map(s=>`<span class="skill-pill sp-software">${s}</span>`).join('')}
+        </div>
+      </div>
+      <div class="skill-grp">
+        <div class="skill-grp-title"><i class="fas fa-code"></i>Programming & Tools</div>
+        <div class="skill-pills">
+          ${['Custom Optimization Code (I-GWO, SPO, GMO)','Simulink Model Design','MATLAB Scripting','LaTeX','AutoCAD 2D','PLC Programming'].map(s=>`<span class="skill-pill sp-tool">${s}</span>`).join('')}
+        </div>
+      </div>
+      <div class="skill-grp">
+        <div class="skill-grp-title"><i class="fas fa-language"></i>Languages</div>
+        <div class="skill-pills">
+          <span class="skill-pill sp-lang">Arabic (Native)</span>
+          <span class="skill-pill sp-lang">English (Excellent — Certified, AUC)</span>
+        </div>
+      </div>
+    </div>
+    <div class="pane-sec"><h2><i class="fas fa-certificate"></i>Certifications</h2>
+      <ul style="list-style:none;padding:0">
+        ${['English Language — Grade: Excellent | American University in Cairo, School of Continuing Education',
+           'AutoCAD 2D — Grade: Excellent | SYSNET, Cairo University',
+           'PLC Programming — Grade: Excellent | JELECOM Training Center, Ain Shams University'].map(c=>`
+        <li style="padding:10px 14px;border-bottom:1px solid var(--g100);font-size:13.5px;display:flex;align-items:center;gap:10px">
+          <i class="fas fa-award" style="color:var(--gold);flex-shrink:0"></i>${c}</li>`).join('')}
+      </ul>
+    </div>
+ `; }
+function switchTab(name) {
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.top-bar nav a').forEach(a=>a.classList.remove('active'));
+  const btn = [...document.querySelectorAll('.tab-btn')].find(b=>b.getAttribute('onclick').includes(name));
+  if(btn) btn.classList.add('active');
+  const pane = document.getElementById('tab-'+name);
+  if(pane) pane.classList.add('active');
+
+ document.querySelectorAll('.top-bar nav a').forEach(x=>x.classList.toggle('active',x.getAttribute('onclick').includes(name)))
+ document.querySelector('.tabs').scrollIntoView({block:'start'})
+}
+
 const d=__DATA__, works=Object.entries(d.works).sort((a,b)=>b[1].year-a[1].year),s=d.scholar;
 const $=x=>document.querySelector(x),q=$('input'),year=$('select'),out=$('#results');
 function el(parent,tag,value,cls){const x=document.createElement(tag);x.textContent=value??'';if(cls)x.className=cls;parent.append(x);return x}
-for(const [label,n] of [['Publications',works.length],['Citations',s.citations],['h-index',s.h],['i10-index',s.i10]]){
- const block=el($('#stats'),'div');el(block,'b',n);block.append(label)}
-let stamp=el($('#stats'),'div');el(stamp,'small','Google Scholar');el(stamp,'p',s.date)
+
+const journals=works.filter(([,w])=>w.kind==='Journal').length;
+for(const [label,n] of [['Publications',works.length],['Journal papers',journals],['Conferences',works.length-journals],['Citations',s.citations],['h-index',s.h],['i10-index',s.i10]]){
+ const box=el($('#stats'),'div','','stat-item');el(box,'div',n,'stat-num');el(box,'div',label,'stat-label')}
+$('#stamp').textContent='Citation totals and indices · Google Scholar · '+s.date;
+function externalLinks(){document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'})}
 for(const y of new Set(works.map(([,w])=>w.year)))year.add(new Option(y,y))
 let mode='All';
 function draw(){
@@ -35,7 +612,7 @@ function draw(){
  for(const [doi,w] of works){
  if((mode!=='All'&&w.kind!==(metrics?'Journal':mode))||(year.value&&year.value!=w.year)||![doi,w.title,w.venue,w.authors].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))continue;
  const key=metrics?w.venue:doi;if(seen.has(key))continue;seen.add(key);
- const a=el(out,'article');el(a,'div',metrics?'Journal':w.year,'year');const body=el(a,'div');
+ const a=el(out,'article','','entry');const body=el(a,'div');
  const journal=d.journals[w.issn];
  if(metrics){
  el(body,'h3',w.venue)
@@ -55,15 +632,17 @@ function draw(){
  for(const m of ['CiteScore','SJR','SNIP']){
  const td=el(r,'td'),v=journal.years[y][m];if(v==null)td.textContent='—';else el(td,'a',v).href='https://www.scopus.com/sourceid/'+journal.source}}
  el(body,'p','Source: Scopus · Checked '+journal.checked);continue}
- el(body,'small',w.kind+' · '+w.venue+(doi.endsWith('j.est.2026.125705')?' · Online 2026':''));
- el(body,'h3',w.title);el(body,'p',w.authors);
- const meta=el(body,'div','','meta');el(meta,'a','DOI ↗').href='https://doi.org/'+doi.split('/').map(encodeURIComponent).join('/');
+ el(body,'small',w.year+' · '+w.kind+' · '+w.venue+(doi.endsWith('j.est.2026.125705')?' · Online 2026':''));
+ const heading=el(body,'h3');el(body,'p',w.authors);
+ const meta=el(body,'div','','meta');el(heading,'a',w.title).href=el(meta,'a','DOI ↗').href='https://doi.org/'+doi.split('/').map(encodeURIComponent).join('/');
  if(w.citations!=null)el(meta,'span',w.citations+' Crossref citations · '+w.checked)
  }
+ $('#sectionTitle').textContent=metrics?'Journal metrics':'Publications';externalLinks();
  $('#count').textContent=seen.size+(metrics?' journal':' paper')+(seen.size===1?'':'s')
  if(!seen.size)el(out,'p','No matches. Try a different search or year.')
 }
-document.querySelectorAll('button').forEach(b=>b.onclick=()=>{mode=b.textContent;document.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t===b));draw()})
-q.oninput=year.onchange=draw;draw()
-$('#status').textContent='Initial bibliography and Scholar totals from the December 2026 CV. Publication count reflects this archive. Crossref citations and Scholar totals cover different records. '+Object.entries(d.status).map(([k,v])=>k+' · '+v).join(' | ')
-</script></html>
+document.querySelectorAll('.controls button').forEach(b=>b.onclick=()=>{mode=b.textContent;document.querySelectorAll('.controls button').forEach(t=>t.setAttribute('aria-pressed',t===b));draw()})
+q.oninput=year.onchange=draw;draw(); [...out.children].slice(0,3).forEach(p=>$('#recent').append(p.cloneNode(true)));
+$('#status').textContent='Publication count reflects this archive. Crossref citations and Scholar totals cover different records. '+Object.entries(d.status).map(([k,v])=>k+' · '+v).join(' | ')
+renderTimeline(EMPLOYMENT,'emp-timeline');renderTimeline(EDUCATION,'edu-timeline');renderResearch();renderTeaching();renderReviews();renderSkills();externalLinks()
+</script></body></html>
