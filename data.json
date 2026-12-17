@@ -8,7 +8,7 @@
       "kind": "Journal",
       "issn": "2352-152X",
       "citations": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1049/enc2.70051": {
       "title": "Large language model-enhanced deep reinforcement learning for voltage control in active distribution networks",
@@ -18,7 +18,7 @@
       "kind": "Journal",
       "issn": "2634-1581",
       "citations": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1016/j.rser.2026.117148": {
       "title": "Fractional-order techniques in renewable energy microgrids: A comprehensive survey of modeling, control, and forecasting methods",
@@ -27,8 +27,8 @@
       "venue": "Renewable and Sustainable Energy Reviews",
       "kind": "Journal",
       "issn": "1364-0321",
-      "citations": 4,
-      "checked": "2026-12-14"
+      "citations": 5,
+      "checked": "2026-12-17"
     },
     "10.1016/j.compeleceng.2025.110715": {
       "title": "Optimal placement and sizing of distributed energy resources in active distribution networks under uncertainty: A multi-objective approach using electric eel foraging optimization",
@@ -38,7 +38,7 @@
       "kind": "Journal",
       "issn": "0045-7906",
       "citations": 8,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1016/j.est.2024.110606": {
       "title": "A novel multi-objective tuning formula for load frequency controllers in an isolated low-inertia microgrid incorporating PV/wind/FC/BESS",
@@ -48,7 +48,7 @@
       "kind": "Journal",
       "issn": "2352-152X",
       "citations": 34,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1016/j.asej.2023.102526": {
       "title": "A novel cascade-loop controller for load frequency control of isolated microgrid via dandelion optimizer",
@@ -58,7 +58,7 @@
       "kind": "Journal",
       "issn": "2090-4479",
       "citations": 51,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/access.2023.3234043": {
       "title": "Enhancing the conventional controllers for load frequency control of isolated microgrids using proposed multi-objective formulation via artificial rabbits optimization algorithm",
@@ -68,7 +68,7 @@
       "kind": "Journal",
       "issn": "2169-3536",
       "citations": 120,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/mepcon66918.2026.11360215": {
       "title": "Techno-Economic Analysis of a Hybrid Diesel-Wind-Battery System for a Case Study in Egypt",
@@ -77,7 +77,7 @@
       "venue": "MEPCON",
       "kind": "Conference",
       "citations": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1049/icp.2025.3343": {
       "title": "Advanced magnetic-integrated multi-trap LCL filter to suppress harmonics in avionics systems",
@@ -86,7 +86,7 @@
       "venue": "IET Conference Proceedings",
       "kind": "Conference",
       "citations": 1,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/mepcon63025.2024.10850278": {
       "title": "Spatial and Capacity Optimization of Grid-Connected Photovoltaic Systems Using Crayfish Algorithm",
@@ -95,7 +95,7 @@
       "venue": "MEPCON",
       "kind": "Conference",
       "citations": 1,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/mepcon63025.2024.10850475": {
       "title": "Enhancing Microgrid Energy Management Incorporating Renewable Energy and Energy Storage Systems via Geometric Mean Optimizer",
@@ -104,7 +104,7 @@
       "venue": "MEPCON",
       "kind": "Conference",
       "citations": 1,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/mepcon63025.2024.10850440": {
       "title": "Combined Voltage and Frequency Regulation for Isolated Microgrid via Flow Direction Algorithm",
@@ -113,7 +113,7 @@
       "venue": "MEPCON",
       "kind": "Conference",
       "citations": 1,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/mepcon63025.2024.10850456": {
       "title": "Techno-Economic and Environmental Analysis of Hybrid Microgrids: A Real Case Study for An Industrial Application in Egypt",
@@ -122,7 +122,7 @@
       "venue": "MEPCON",
       "kind": "Conference",
       "citations": 1,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/mepcon58725.2023.10462456": {
       "title": "Novel Single Loop Load Frequency Controller for Isolated Microgrid Via Geometric Mean Optimization",
@@ -131,7 +131,7 @@
       "venue": "MEPCON",
       "kind": "Conference",
       "citations": 4,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "10.1109/cpere65146.2025.11240026": {
       "title": "Time-Series Optimal Power Flow Analysis of the IEEE 57-Bus System with PV-Based Distributed Generation Using Modified Rat Swarm Optimization",
@@ -140,12 +140,12 @@
       "venue": "2025 IEEE Conference on Power Electronics and Renewable Energy (CPERE)",
       "kind": "Conference",
       "citations": 0,
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     }
   },
   "scholar": {
-    "date": "2026-12-14 \u00b7 SearchApi",
-    "citations": 297,
+    "date": "2026-12-17 \u00b7 SearchApi",
+    "citations": 298,
     "h": 5,
     "i10": 5
   },
@@ -159,7 +159,7 @@
         }
       },
       "source": "18159",
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "1364-0321": {
       "years": {
@@ -170,7 +170,7 @@
         }
       },
       "source": "27567",
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "2090-4479": {
       "years": {
@@ -181,7 +181,7 @@
         }
       },
       "source": "19700200705",
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "2169-3536": {
       "years": {
@@ -192,7 +192,7 @@
         }
       },
       "source": "21100374601",
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     },
     "2352-152X": {
       "years": {
@@ -203,18 +203,18 @@
         }
       },
       "source": "21100400826",
-      "checked": "2026-12-14"
+      "checked": "2026-12-17"
     }
   },
   "status": {
-    "ORCID": "2026-12-14",
-    "Crossref": "2026-12-14 (15 records)",
-    "Scopus": "2026-12-14",
-    "Scopus 0045-7906": "2026-12-14",
-    "Scopus 1364-0321": "2026-12-14",
-    "Scopus 2090-4479": "2026-12-14",
-    "Scopus 2169-3536": "2026-12-14",
-    "Scopus 2352-152X": "2026-12-14",
-    "Google Scholar": "2026-12-14"
+    "ORCID": "2026-12-17",
+    "Crossref": "2026-12-17 (15 records)",
+    "Scopus": "2026-12-17",
+    "Scopus 0045-7906": "2026-12-17",
+    "Scopus 1364-0321": "2026-12-17",
+    "Scopus 2090-4479": "2026-12-17",
+    "Scopus 2169-3536": "2026-12-17",
+    "Scopus 2352-152X": "2026-12-17",
+    "Google Scholar": "2026-12-17"
   }
 }
